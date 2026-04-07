@@ -31,14 +31,6 @@
 
 ---
 
-## Screenshots
-
-(Add your screenshots here)
-
-Example:
-![Error Screenshot](images/error.png)
-
----
 
 ## Final Result
 
