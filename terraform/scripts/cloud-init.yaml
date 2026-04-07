@@ -4,7 +4,7 @@ users:
     sudo: ALL=(ALL) NOPASSWD:ALL
     shell: /bin/bash
     ssh_authorized_keys:
-      - <YOUR_PUBLIC_KEY>
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJy+YIiL2e4ytV8lRJ0oWtsFlEjrE9rdxTWjOYGxEE82 4640-lab-key
 
 packages:
   - nginx
